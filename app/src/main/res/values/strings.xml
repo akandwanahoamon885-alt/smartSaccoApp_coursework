@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">SmartSaccoApp</string>
+    <string name="welcome_message">Welcome to Smart Sacco</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+
+    <!-- Customer Care Language -->
+    <string name="thank_you_service">Thank you for using our services. Your transaction is being processed securely.</string>
+    <string name="transaction_success_msg">Transaction successful! Thank you for choosing SmartSacco. We value your membership.</string>
+    <string name="loan_applied_msg">Your loan application has been received. Thank you for trusting us with your financial growth.</string>
+    <string name="support_footer">We are here to serve you 24/7. Your financial freedom is our priority.</string>
+
+    <!-- Terms and Conditions -->
+    <string name="terms_title">Terms and Conditions</string>
+    <string name="terms_content">1. All deposits are non-refundable but can be withdrawn as per SACCO policies.\n2. Loans are subject to approval based on your credit status and savings.\n3. Interest rates are determined by the SACCO committee.\n4. By using this app, you agree to our data privacy policy.</string>
+</resources>

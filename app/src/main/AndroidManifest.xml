@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="SmartSaccoApp"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SmartSaccoApp">
+
+        <!-- Other Activities -->
+        <activity android:name=".activities.LoanActivity"/>
+        <activity android:name=".activities.DepositActivity"/>
+        <activity android:name=".activities.WithdrawActivity"/>
+        <activity android:name=".activities.DashboardActivity"/>
+        <activity android:name=".activities.RegisterActivity"/>
+        <activity android:name=".activities.AdminDashboardActivity"/>
+        <activity android:name=".activities.ManageMembersActivity"/>
+        <activity android:name=".activities.SaccoVerificationActivity"/>
+        <activity android:name=".activities.TransactionsActivity"/>
+        <activity android:name=".activities.NotificationsActivity"/>
+        <activity android:name=".activities.AdminSettingsActivity"/>
+        <activity android:name=".activities.RepaymentActivity"/>
+        <activity android:name=".activities.ForgotPasswordActivity"/>
+        <activity android:name=".activities.ManageResetsActivity"/>
+        <activity android:name=".activities.TermsActivity"/>
+        <activity android:name=".activities.ProfileActivity"/>
+        <activity android:name=".activities.FinancialLiteracyActivity"/>
+
+        <!-- MAIN ACTIVITY -->
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>

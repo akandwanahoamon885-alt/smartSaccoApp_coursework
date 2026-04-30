@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Background Circle for a Modern Look -->
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0" />
+
+    <!-- Stylized Shield/Building for Security and Institution -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,25 L75,35 V55 C75,70 50,80 50,80 C50,80 25,70 25,55 V35 L50,25 Z" />
+
+    <!-- Growth / Upward Trend Line -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M35,60 L45,50 L55,55 L65,40 L65,50 L68,50 L68,35 L53,35 L53,38 L63,38 L55,50 L45,45 L33,57 Z" />
+
+    <!-- Professional Accent: A small coin/dot -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M50,15m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+
+</vector>
